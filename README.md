@@ -190,12 +190,6 @@ Individual events and webhooks the provider emits.
 - [/webhook](https://apis.io/channels/zoom/zoom-meeting-webhooks-webhook-6/)
 - …and 3 more published on APIs.io
 
-#### GraphQL (1)
-
-GraphQL schemas.
-
-- [Moved to /providers/zoom/](https://apis.io/graphqls/zoom/zoom-graphql/)
-
 #### MCP servers (1)
 
 Model Context Protocol servers that expose the API to agents.
@@ -208,12 +202,17 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Zoom Agentic Access](https://apis.io/agentic-access/zoom/zoom-agentic-access/)
 
-#### JSON Schema (25)
+#### JSON Schema (39)
 
 The data models the API reads and writes.
 
+- [LiveStreamUpdateRequest](https://apis.io/schemas/zoom/zoom-live-stream-update-request/)
 - [Zoom Meeting API Core Models](https://apis.io/schemas/zoom/zoom-meeting/)
+- [MeetingCreateRequest](https://apis.io/schemas/zoom/zoom-meeting-create-request/)
+- [MeetingCreateResponse](https://apis.io/schemas/zoom/zoom-meeting-create-response/)
+- [MeetingDetails](https://apis.io/schemas/zoom/zoom-meeting-details/)
 - [ErrorResponse](https://apis.io/schemas/zoom/zoom-meeting-error-response/)
+- [MeetingList](https://apis.io/schemas/zoom/zoom-meeting-list/)
 - [LiveStreamUpdateRequest](https://apis.io/schemas/zoom/zoom-meeting-live-stream-update-request/)
 - [MeetingCreateRequest](https://apis.io/schemas/zoom/zoom-meeting-meeting-create-request/)
 - [MeetingCreateResponse](https://apis.io/schemas/zoom/zoom-meeting-meeting-create-response/)
@@ -232,11 +231,7 @@ The data models the API reads and writes.
 - [PollQuestion](https://apis.io/schemas/zoom/zoom-meeting-poll-question/)
 - [RecordingFile](https://apis.io/schemas/zoom/zoom-meeting-recording-file/)
 - [RecordingList](https://apis.io/schemas/zoom/zoom-meeting-recording-list/)
-- [Recurrence](https://apis.io/schemas/zoom/zoom-meeting-recurrence/)
-- [Registrant](https://apis.io/schemas/zoom/zoom-meeting-registrant/)
-- [RegistrantCreateRequest](https://apis.io/schemas/zoom/zoom-meeting-registrant-create-request/)
-- [RegistrantCreateResponse](https://apis.io/schemas/zoom/zoom-meeting-registrant-create-response/)
-- [RegistrantList](https://apis.io/schemas/zoom/zoom-meeting-registrant-list/)
+- …and 14 more published on APIs.io
 
 #### JSON Structure (24)
 
@@ -362,12 +357,13 @@ OpenAPI overlays, including conversational phrasing for each operation.
 - [Zoom User Api Phrasing Overlay](https://apis.io/overlays/zoom/zoom-user-api-phrasing-overlay/)
 - [Zoom Webinar Api Phrasing Overlay](https://apis.io/overlays/zoom/zoom-webinar-api-phrasing-overlay/)
 
-#### Governance rules (3)
+#### Governance rules (4)
 
 Spectral rulesets for the provider's contracts.
 
 - [Zoom — asyncapi rules](https://apis.io/rules/zoom/zoom-asyncapi-spectral-rules/)
 - [Zoom — jsonschema rules](https://apis.io/rules/zoom/zoom-jsonschema-spectral-rules/)
+- [Zoom API Rules](https://apis.io/rules/zoom/zoom-rules/)
 - [Zoom API Rules](https://apis.io/rules/zoom/zoom-spectral-rules/)
 
 #### Security (3)
@@ -408,28 +404,31 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://zoom.us)
 - [Documentation](https://developers.zoom.us/docs/)
-- [Getting started](https://developers.zoom.us/docs/api/rest/getting-started/)
+- [Getting started](https://developers.zoom.us/docs/build-flow/quick-start-guide)
+- [Pricing](https://zoom.us/pricing)
 - [Support](https://devsupport.zoom.us/hc/en-us)
-- [Changelog](https://developers.zoom.us/docs/api/rest/changelog/)
 - [Blog](https://developers.zoom.us/blog/)
+- [Security](https://www.zoom.com/en/trust/reporting-vulnerability/)
+- [Trust centre](https://www.zoom.com/en/trust/)
 - [Terms of service](https://explore.zoom.us/en/terms/)
 - [Privacy policy](https://explore.zoom.us/en/privacy/)
+- [GitHub](https://github.com/zoom)
 - [Status](https://status.zoom.us/)
 
 ## API Evangelist rating
 
-**Kin Score 56.2** — strong · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 57.1** — strong · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 80.0 |
-| Contract quality | 68.0 |
+| Contract quality | 68.1 |
 | Contract governance | 13.6 |
-| Operational transparency | 39.5 |
+| Operational transparency | 35.7 |
 | Developer ergonomics | 64.8 |
-| Access clarity | 42.1 |
+| Access clarity | 48.9 |
 
-**Agent readiness 55.2** — agent-ready (gated down from agent-native)
+**Agent readiness 57.4** — agent-ready (gated down from agent-native)
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -439,10 +438,10 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | MCP Server | verified |
 | Auth Clarity | served (partial credit) |
 | Idempotency | — |
-| Error Semantics | documented (partial credit) |
+| Error Semantics | verified |
 | OpenAPI Examples | verified |
 | Rate Limit Signal | documented (partial credit) |
-| Event Surface Described | derived (partial credit) |
+| Event Surface Described | verified |
 | Agent Skills | unknown |
 | Well Known Catalog | — |
 | Consent Identity | — |
@@ -454,6 +453,11 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | na |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | served (partial credit) |
 
 **Regulatory alignment 40.2** — Horizontal (data, software, accessibility, platform)
 
