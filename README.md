@@ -153,11 +153,12 @@ Multi-step workflows that chain operations into a business task.
 - [Zoom User Report With Recordings](https://apis.io/arazzos/zoom/zoom-user-report-recordings-workflow/)
 - [Zoom Webinar Registration](https://apis.io/arazzos/zoom/zoom-webinar-registration-workflow/)
 
-#### AsyncAPI (1)
+#### AsyncAPI (2)
 
 Event-driven and webhook contracts.
 
 - [Zoom Meeting Webhooks](https://apis.io/asyncapis/zoom/zoom-meeting-webhooks-asyncapi/)
+- [Zoom Webhooks](https://apis.io/asyncapis/zoom/zoom-webhooks/)
 
 #### Event channels (28)
 
